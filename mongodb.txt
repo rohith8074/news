@@ -1,0 +1,3 @@
+mongodb+srv://rohith8074:tIyACamuNK5xD1dS@cluster0.zfngud1.mongodb.net/ 
+mongodb uri for vscode
+rohith.p@lyzr.ai
